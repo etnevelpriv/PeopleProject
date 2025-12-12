@@ -63,7 +63,7 @@ namespace PeopleProject.Tests
             SetUp(people);
             Assert.Throws<ArgumentException>(() => people.AtlagEletkor(-1, 100));
         }
-        [Test]
+        [Test] 
         public void AtlagEletkorErvenytelen3()
         {
             People people = new People();
